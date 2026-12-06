@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MONEY MIRROR</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>💰 MONEY MIRROR</h1>
+        <p>Your Money. Your Decisions. Your Future.</p>
+    </header>
+<nav class="main-nav">
+    <a href="#dashboard">Dashboard</a>
+    <a href="#simulator">Money Simulator</a>
+    <a href="#emergency">Emergency Shield</a>
+    <a href="#goals">Goal Planner</a>
+    <a href="#learning">Learning Center</a>
+    <a href="#report">My Report</a>
+</nav>
+    <main>
+        <section class="welcome">
+            <h2>Welcome to MONEY MIRROR</h2>
+            <p>Understand your money. Prepare for tomorrow.</p>
+            <button onclick="showMessage()">Get Started</button>
+        </section>
+<section class="dashboard" id="dashboard">
+    <h2>📊 My Money Dashboard</h2>
+    <p>Manage your monthly finances</p>
+
+    <div class="money-inputs">
+        <label>Monthly Income (₹)</label>
+        <input type="number" id="income" placeholder="Enter your income">
+
+        <label>Monthly Expenses (₹)</label>
+        <input type="number" id="expenses" placeholder="Enter your expenses">
+
+        <button onclick="calculateMoney()">Calculate My Money</button>
+    </div>
+
+    <div class="money-results">
+        <div class="result-card">
+            <h3>Monthly Income</h3>
+            <p id="showIncome">₹0</p>
+        </div>
+
+        <div class="result-card">
+            <h3>Monthly Expenses</h3>
+            <p id="showExpenses">₹0</p>
+        </div>
+
+        <div class="result-card">
+            <h3>Available Balance</h3>
+            <p id="showBalance">₹0</p>
+        </div>
+
+        <div class="result-card">
+            <h3>Savings Rate</h3>
+            <p id="showSavings">0%</p>
+        </div>
+    </div>
+
+    <p id="moneyMessage"></p>
+    <div class="chart-container">
+    <h3>📊 Income vs Expenses Chart</h3>
+    <canvas id="moneyChart"></canvas>
+</div>
+</section>
+        <section class="features">
+            <h2>Explore Your Financial Future</h2>
+            <div class="feature-card">
+                <h3>📊 My Money Dashboard</h3>
+                <p>Understand your monthly income and expenses.</p>
+            </div>
+            <div class="feature-card">
+                <h3>🔮 Future Money Simulator</h3>
+                <p>Explore how today's decisions affect your savings.</p>
+            </div>
+            <div class="feature-card">
+                <h3>🛡️ Emergency Shield</h3>
+                <p>Check your readiness for unexpected expenses.</p>
+            </div>
+            <div class="feature-card">
+                <h3>🎯 Dream & Goal Planner</h3>
+                <p>Plan your savings for important goals.</p>
+            </div>
+            <div class="feature-card">
+                <h3>📚 Financial Learning</h3>
+                <p>Learn useful money management skills.</p>
+            </div>
+        </section>
+    </main>
+    <section class="simulator" id="simulator">
+    <h2>🔮 Future Money Simulator</h2>
+    <p>See how today's decisions affect your financial future.</p>
+
+    <label>Current Monthly Savings (₹)</label>
+    <input type="number" id="currentSavings" placeholder="Example: 8000">
+
+    <label>Purchase Amount (₹)</label>
+    <input type="number" id="purchaseAmount" placeholder="Example: 15000">
+
+    <label>Monthly Savings Target (₹)</label>
+    <input type="number" id="monthlyTarget" placeholder="Example: 3000">
+
+    <button onclick="simulateFuture()">Simulate My Future</button>
+
+    <div class="simulation-result">
+        <h3>Simulation Results</h3>
+        <p id="remainingMoney">Remaining Money: ₹0</p>
+        <p id="goalTime">Goal Completion: Not calculated</p>
+        <p id="futureMessage"></p>
+    </div>
+</section>
+<section class="emergency" id="emergency">
+    <h2>🛡️ Emergency Shield</h2>
+    <p>Check your readiness for unexpected expenses.</p>
+
+    <label>Available Emergency Savings (₹)</label>
+    <input type="number" id="emergencySavings" placeholder="Example: 10000">
+
+    <label>Unexpected Expense (₹)</label>
+    <input type="number" id="emergencyExpense" placeholder="Example: 15000">
+
+    <button onclick="checkEmergency()">Check My Readiness</button>
+
+    <div class="emergency-result">
+        <h3>Emergency Readiness Result</h3>
+        <p id="emergencyBalance">Your result will appear here.</p>
+        <p id="emergencyMessage"></p>
+    </div>
+</section>
+<section class="goal-planner" id="goals">
+    <h2>🎯 Dream & Goal Planner</h2>
+    <p>Turn your dreams into achievable savings goals.</p>
+
+    <label>Choose Your Goal</label>
+    <select id="goalName">
+        <option value="Laptop">Laptop</option>
+        <option value="Education Fees">Education Fees</option>
+        <option value="Emergency Fund">Emergency Fund</option>
+        <option value="Other Dream">Other Dream</option>
+    </select>
+
+    <label>Target Amount (₹)</label>
+    <input type="number" id="goalAmount" placeholder="Example: 30000">
+
+    <label>Already Saved (₹)</label>
+    <input type="number" id="goalSaved" placeholder="Example: 5000">
+
+    <label>Monthly Savings (₹)</label>
+    <input type="number" id="goalMonthly" placeholder="Example: 3000">
+
+    <button onclick="calculateGoal()">Create My Savings Plan</button>
+
+    <div class="goal-result">
+        <h3>Your Goal Plan</h3>
+        <p id="goalRemaining">Remaining Amount: Not calculated</p>
+        <p id="goalMonths">Completion Time: Not calculated</p>
+        <p id="goalAdvice"></p>
+    </div>
+</section>
+<section class="learning-center" id="learning">
+    <h2>Financial Learning Center</h2>
+    <p>Learn smart money habits for a better financial future.</p>
+
+    <div class="lesson">
+        <h3>1. Smart Saving</h3>
+        <p>Save a part of your income regularly. Build an emergency fund for unexpected needs.</p>
+    </div>
+
+    <div class="lesson">
+        <h3>2. Banking Basics</h3>
+        <p>Understand savings accounts, deposits, interest and bank statements.</p>
+    </div>
+
+    <div class="lesson">
+        <h3>3. Loans and EMI</h3>
+        <p>Before taking a loan, understand the interest rate, EMI and total repayment amount.</p>
+    </div>
+
+    <div class="lesson">
+        <h3>4. Digital Payment Safety</h3>
+        <p>Never share your UPI PIN, OTP or banking password. Verify payment requests before approving them.</p>
+    </div>
+
+    <div class="lesson">
+        <h3>5. Budgeting</h3>
+        <p>Plan your income, control unnecessary expenses and set realistic savings goals.</p>
+    </div>
+</section>
+<section class="quiz-section">
+    <h2>Financial Knowledge Quiz</h2>
+    <p>Test your financial knowledge!</p>
+
+    <h3>Q1. What should you do before taking a loan?</h3>
+
+    <label>
+        <input type="radio" name="q1" value="a">
+        Check interest rate and EMI
+    </label>
+
+    <label>
+        <input type="radio" name="q1" value="b">
+        Ignore repayment
+    </label>
+
+    <label>
+        <input type="radio" name="q1" value="c">
+        Borrow without planning
+    </label>
+
+    <button onclick="checkQuiz()">Submit Answer</button>
+
+    <p id="quizResult"></p>
+</section>
+<section class="financial-report" id="report">
+    <h2>My Financial Report</h2>
+    <p>Get a quick summary of your financial health.</p>
+
+    <button onclick="generateReport()">
+        Generate My Report
+    </button>
+
+    <div id="reportResult">
+        <p>Your financial report will appear here.</p>
+    </div>
+
+    <button onclick="window.print()">
+        Print / Save as PDF
+    </button>
+</section>
+    <footer>
+        <p>© 2026 MONEY MIRROR | Smart Financial Literacy</p>
+    </footer>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

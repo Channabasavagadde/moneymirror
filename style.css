@@ -1,0 +1,547 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f6fb;
+    color: #172033;
+}
+
+header {
+    background: #101d3a;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #cbd5e1;
+}
+
+main {
+    max-width: 1000px;
+    margin: 35px auto;
+    padding: 20px;
+}
+
+.welcome {
+    background: white;
+    padding: 35px;
+    text-align: center;
+    border-radius: 16px;
+    box-shadow: 0 4px 18px #00000010;
+}
+
+.welcome h2 {
+    margin-bottom: 12px;
+}
+
+.welcome p {
+    color: #64748b;
+    margin-bottom: 22px;
+}
+
+button {
+    background: #176b55;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.features {
+    margin-top: 35px;
+}
+
+.features h2 {
+    margin-bottom: 20px;
+}
+
+.feature-card {
+    background: white;
+    padding: 22px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+}
+
+.feature-card h3 {
+    margin-bottom: 8px;
+    color: #176b55;
+}
+
+.feature-card p {
+    color: #64748b;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #64748b;
+}
+/* MONEY MIRROR DASHBOARD */
+
+.dashboard {
+    background: white;
+    padding: 30px;
+    margin-top: 35px;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px #00000012;
+}
+
+.dashboard h2 {
+    color: #176b55;
+    margin-bottom: 10px;
+}
+
+.dashboard > p {
+    color: #64748b;
+    margin-bottom: 20px;
+}
+
+.money-inputs {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 450px;
+}
+
+.money-inputs label {
+    font-weight: bold;
+}
+
+.money-inputs input {
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.money-results {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.result-card {
+    background: #eff8f4;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.result-card h3 {
+    color: #64748b;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.result-card p {
+    color: #176b55;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+#moneyMessage {
+    margin-top: 20px;
+    font-weight: bold;
+    color: #176b55;
+}
+
+@media (max-width: 600px) {
+    .money-results {
+        grid-template-columns: 1fr;
+    }
+}
+/* FUTURE MONEY SIMULATOR */
+
+.simulator {
+    background: #ffffff;
+    padding: 30px;
+    margin-top: 35px;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px #00000012;
+}
+
+.simulator h2 {
+    color: #176b55;
+    margin-bottom: 12px;
+}
+
+.simulator > p {
+    color: #64748b;
+    margin-bottom: 22px;
+}
+
+.simulator label {
+    display: block;
+    font-weight: bold;
+    margin-top: 15px;
+    margin-bottom: 8px;
+}
+
+.simulator input {
+    width: 100%;
+    max-width: 450px;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.simulator button {
+    display: block;
+    margin-top: 20px;
+}
+
+.simulation-result {
+    background: #eff8f4;
+    padding: 22px;
+    margin-top: 25px;
+    border-radius: 12px;
+}
+
+.simulation-result h3 {
+    color: #176b55;
+    margin-bottom: 15px;
+}
+
+.simulation-result p {
+    margin-top: 12px;
+    font-weight: bold;
+    color: #334155;
+}
+/* EMERGENCY SHIELD */
+
+.emergency {
+    background: #ffffff;
+    padding: 30px;
+    margin-top: 35px;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px #00000012;
+    border-left: 5px solid #0e9f91;
+}
+
+.emergency h2 {
+    color: #176b55;
+    margin-bottom: 12px;
+}
+
+.emergency > p {
+    color: #64748b;
+    margin-bottom: 22px;
+}
+
+.emergency label {
+    display: block;
+    font-weight: bold;
+    margin-top: 15px;
+    margin-bottom: 8px;
+}
+
+.emergency input {
+    width: 100%;
+    max-width: 450px;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.emergency button {
+    display: block;
+    margin-top: 20px;
+}
+
+.emergency-result {
+    background: #eff8f4;
+    padding: 22px;
+    margin-top: 25px;
+    border-radius: 12px;
+}
+
+.emergency-result h3 {
+    color: #176b55;
+    margin-bottom: 15px;
+}
+
+.emergency-result p {
+    margin-top: 12px;
+    font-weight: bold;
+    color: #334155;
+}
+/* DREAM AND GOAL PLANNER */
+
+.goal-planner {
+    background: #ffffff;
+    padding: 30px;
+    margin-top: 35px;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px #00000012;
+    border-left: 5px solid #8b5cf6;
+}
+
+.goal-planner h2 {
+    color: #176b55;
+    margin-bottom: 12px;
+}
+
+.goal-planner > p {
+    color: #64748b;
+    margin-bottom: 22px;
+}
+
+.goal-planner label {
+    display: block;
+    font-weight: bold;
+    margin-top: 15px;
+    margin-bottom: 8px;
+}
+
+.goal-planner input,
+.goal-planner select {
+    width: 100%;
+    max-width: 450px;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.goal-planner button {
+    display: block;
+    margin-top: 20px;
+}
+
+.goal-result {
+    background: #f3efff;
+    padding: 22px;
+    margin-top: 25px;
+    border-radius: 12px;
+}
+
+.goal-result h3 {
+    color: #6d45b5;
+    margin-bottom: 15px;
+}
+
+.goal-result p {
+    margin-top: 12px;
+    font-weight: bold;
+    color: #334155;
+}
+.learning-center {
+    background: #ffffff;
+    padding: 30px;
+    margin: 30px auto;
+    border-radius: 15px;
+    max-width: 1000px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.learning-center h2 {
+    color: #123b63;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.learning-center > p {
+    text-align: center;
+    color: #555;
+    margin-bottom: 25px;
+}
+
+.lesson {
+    background: #f1f6fb;
+    padding: 18px;
+    margin: 15px 0;
+    border-left: 5px solid #2476b9;
+    border-radius: 8px;
+}
+
+.lesson h3 {
+    color: #174d78;
+    margin-bottom: 8px;
+}
+
+.lesson p {
+    color: #444;
+    line-height: 1.6;
+}
+.quiz-section {
+    background: #ffffff;
+    padding: 30px;
+    margin: 30px auto;
+    max-width: 1000px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.quiz-section h2 {
+    color: #123b63;
+    text-align: center;
+}
+
+.quiz-section h3 {
+    color: #174d78;
+    margin: 20px 0;
+}
+
+.quiz-section label {
+    display: block;
+    padding: 12px;
+    margin: 10px 0;
+    background: #f1f6fb;
+    border-radius: 8px;
+}
+
+.quiz-section button {
+    background: #174d78;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+#quizResult {
+    font-weight: bold;
+    margin-top: 15px;
+}
+.financial-report {
+    background: #ffffff;
+    padding: 30px;
+    margin: 30px auto;
+    max-width: 1000px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+.financial-report h2 {
+    color: #123b63;
+    margin-bottom: 12px;
+}
+
+.financial-report p {
+    color: #555;
+    line-height: 1.6;
+}
+
+.financial-report button {
+    background: #174d78;
+    color: white;
+    padding: 12px 22px;
+    margin: 12px 5px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#reportResult {
+    background: #f1f6fb;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .dashboard,
+    .simulator,
+    .emergency,
+    .goal-planner,
+    .learning-center,
+    .quiz-section,
+    .financial-report {
+        padding: 18px;
+        margin: 15px auto;
+        width: 100%;
+    }
+
+    .money-results {
+        grid-template-columns: 1fr;
+    }
+
+    input,
+    select,
+    button {
+        max-width: 100%;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+
+    .feature-card {
+        width: 100%;
+    }
+}
+.main-nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 15px;
+    background: #123b63;
+}
+
+.main-nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.main-nav a:hover {
+    background: #2879b9;
+}
+
+@media (max-width: 768px) {
+    .main-nav {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+/* MONEY MIRROR - PREMIUM BALANCE CARD */
+
+.money-results .result-card:nth-child(3) {
+    background: linear-gradient(135deg, #176b55, #0e9f91);
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px #176b5530;
+}
+
+.money-results .result-card:nth-child(3) h3 {
+    color: #e0fff4;
+    font-size: 15px;
+}
+
+.money-results .result-card:nth-child(3) p {
+    color: white;
+    font-size: 32px;
+    font-weight: bold;
+}
